@@ -1,0 +1,29 @@
+MCP (Model Context Protocol) Introduction
+==========================================
+
+MCP (Model Context Protocol) is an open protocol developed by Anthropic that
+enables AI models like Claude to securely connect with external data sources,
+tools, and services.
+
+Key Concepts:
+-------------
+- MCP Servers: Expose tools, resources, and prompts to AI models
+- MCP Clients: AI applications (like Claude Code) that consume MCP servers
+- Transports: Communication layer (stdio, SSE, HTTP)
+
+Common MCP Servers:
+-------------------
+- filesystem  : Read/write local files and directories
+- git         : Interact with Git repositories
+- fetch       : Fetch content from URLs on the web
+- brave-search: Web search capabilities
+- github      : Interact with GitHub repositories
+
+Benefits:
+---------
+- Standardized interface for AI tool integrations
+- Secure, sandboxed access to external systems
+- Extensible - anyone can build custom MCP servers
+- Works across multiple AI clients and IDEs
+
+For more info: https://modelcontextprotocol.io
